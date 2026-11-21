@@ -817,3 +817,85 @@ body[data-view="shopping"] {
     radial-gradient(circle at top right, #fff0ae 0, transparent 32%),
     linear-gradient(180deg, #fdf9ff 0%, #fffdf1 100%);
 }
+
+.offline-panel {
+  max-width: 1040px;
+  margin: 0 auto 24px;
+  border-top: 1px solid #decdd5;
+  color: #6b5d63;
+  font-size: 13px;
+}
+
+.offline-panel summary {
+  padding: 14px 0;
+  cursor: pointer;
+}
+
+.offline-panel summary small {
+  margin-left: 10px;
+  color: #6b5d63;
+}
+
+.offline-content {
+  padding: 0 0 14px;
+}
+
+.offline-panel p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.offline-panel p:empty {
+  display: none;
+}
+
+.offline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.offline-actions button,
+.offline-notice button {
+  border: 1px solid #c9a0b0;
+  border-radius: 12px;
+  padding: 10px 14px;
+  background: #fff8fb;
+  color: #5f3b4c;
+  cursor: pointer;
+}
+
+.offline-actions button:disabled,
+.offline-notice button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.offline-notice {
+  max-width: 1040px;
+  margin: 12px auto 0;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-radius: 10px;
+  background: #fff0c9;
+  color: #624a17;
+  font-size: 12px;
+}
+
+.offline-notice button {
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+@media (max-width: 1080px) {
+  .offline-panel,
+  .offline-notice {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
